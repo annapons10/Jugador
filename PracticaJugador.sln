@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36511.14 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Jugador", "Jugador\Jugador.csproj", "{190F1A01-4B47-4DC8-99ED-47C90AB23F48}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TestJugador", "TestJugador\TestJugador.csproj", "{A1DED1C0-F281-4870-B3FF-B4788E9C8EBD}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{190F1A01-4B47-4DC8-99ED-47C90AB23F48}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{190F1A01-4B47-4DC8-99ED-47C90AB23F48}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{190F1A01-4B47-4DC8-99ED-47C90AB23F48}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{190F1A01-4B47-4DC8-99ED-47C90AB23F48}.Release|Any CPU.Build.0 = Release|Any CPU
+		{A1DED1C0-F281-4870-B3FF-B4788E9C8EBD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A1DED1C0-F281-4870-B3FF-B4788E9C8EBD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A1DED1C0-F281-4870-B3FF-B4788E9C8EBD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A1DED1C0-F281-4870-B3FF-B4788E9C8EBD}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {5203BA3E-18E7-4DA9-83EC-093C7F80DCD3}
+	EndGlobalSection
+EndGlobal
